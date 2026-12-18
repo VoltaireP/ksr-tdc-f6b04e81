@@ -1,144 +1,99 @@
 {
-  "actions": [
-    "Reviewed the active Meta campaigns and made small changes based on cost per lead, budget use and overall results.",
-    "Made new ads to test for the Escape the IRS book, the Tax Debt book and Never Give Up.",
-    "Paused ads that were not performing, to spend the budget better.",
-    "Launched two ads from posts that already work well, to keep results and delivery steady.",
-    "Launched a carousel ad (several images the viewer swipes through) for the Tax Debt Comic Book, to test that format.",
-    "Started new test ad sets for Escape the IRS, The Collector, and a refund and haven't-filed angle, and turned off four older ad sets.",
-    "Turned off two older image ads."
-  ],
+  "actions": [],
   "alarms": [],
-  "campaign_test": {
-    "columns": [
-      {
-        "cost_per_lead": 1.13,
-        "cost_per_person": 2.0,
-        "end": "2026-11-26",
-        "label": "Before",
-        "leads": 110,
-        "people": 62,
-        "spend": 123.9,
-        "start": "2026-11-20"
-      },
-      {
-        "cost_per_lead": 1.17,
-        "cost_per_person": 2.21,
-        "end": "2026-12-10",
-        "label": "This week",
-        "leads": 151,
-        "people": 80,
-        "spend": 177.0,
-        "start": "2026-12-04"
-      },
-      {
-        "cost_per_lead": 1.0,
-        "cost_per_person": 2.09,
-        "end": "2026-12-07",
-        "label": "Full days at $25 a day",
-        "leads": 180,
-        "people": 86,
-        "spend": 179.57,
-        "start": "2026-12-01"
-      }
-    ],
-    "limit": 2.0,
-    "name": "Tax Debt Book Vol 2",
-    "verdict": "over"
-  },
   "campaigns": [
     {
-      "campaign_name": "KS -DCT- [COLD]-Tax Debt Book Vol 2-Lead -CBO-Scaled 11.30.26",
-      "cost_per_lpv": 0.76,
-      "cost_per_result": 1.17,
+      "campaign_name": "KS -DCT- [COLD]-Tax Debt Book Vol 2-Lead -CBO-Scaled  12.17.26",
+      "cost_per_lpv": 0.82,
+      "cost_per_result": 1.5,
       "cpc": 0.75,
-      "cpm": 37.41,
-      "impressions": 4731,
-      "landing_page_views": 233,
+      "cpm": 30.26,
+      "impressions": 5860,
+      "landing_page_views": 217,
       "link_clicks": 236,
       "messages": 0,
-      "pixel_leads": 151,
+      "pixel_leads": 118,
       "platform": "Meta",
-      "reach": 3011,
+      "reach": 3898,
       "result_type": "Website leads",
-      "results": 151.0,
-      "spend": 177.0,
+      "results": 118.0,
+      "spend": 177.33,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     },
     {
-      "campaign_name": "KS-COLD-DCT-Lead-Free Comic-Tax Underworld-CBO-Scaled 11.30.26",
-      "cost_per_lpv": 0.71,
-      "cost_per_result": 1.94,
-      "cpc": 0.67,
-      "cpm": 67.4,
-      "impressions": 1957,
-      "landing_page_views": 187,
-      "link_clicks": 197,
+      "campaign_name": "KS-COLD-DCT-Lead-Free Comic-Tax Underworld-CBO-Scaled  12.17.26",
+      "cost_per_lpv": 0.93,
+      "cost_per_result": 1.95,
+      "cpc": 0.86,
+      "cpm": 70.66,
+      "impressions": 1769,
+      "landing_page_views": 134,
+      "link_clicks": 145,
       "messages": 0,
-      "pixel_leads": 68,
+      "pixel_leads": 64,
       "platform": "Meta",
-      "reach": 1083,
+      "reach": 971,
       "result_type": "Website leads",
-      "results": 68.0,
-      "spend": 131.9,
+      "results": 64.0,
+      "spend": 124.99,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     },
     {
-      "campaign_name": "[REBUILT 3.16] KS - [COLD] - CS Page-ESCAPE THE IRS-LEAD - CBO-Scaled 11.30.26",
-      "cost_per_lpv": 0.72,
-      "cost_per_result": 1.65,
-      "cpc": 0.69,
-      "cpm": 28.65,
-      "impressions": 3049,
-      "landing_page_views": 121,
-      "link_clicks": 127,
+      "campaign_name": "[REBUILT 3.16] KS - [COLD] - CS Page-ESCAPE THE IRS-LEAD - CBO-Scaled 12.17.26",
+      "cost_per_lpv": 1.02,
+      "cost_per_result": 2.76,
+      "cpc": 0.89,
+      "cpm": 28.35,
+      "impressions": 3015,
+      "landing_page_views": 84,
+      "link_clicks": 96,
       "messages": 0,
-      "pixel_leads": 53,
+      "pixel_leads": 31,
       "platform": "Meta",
-      "reach": 2399,
+      "reach": 2351,
       "result_type": "Website leads",
-      "results": 53.0,
-      "spend": 87.34,
+      "results": 31.0,
+      "spend": 85.47,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     },
     {
       "campaign_name": "REBUILT 3.16.26- FK Media - [COLD] -CS PAGE- Never Give Up-LEAD - CBO-Scaled 11.30.26",
-      "cost_per_lpv": 3.6,
-      "cost_per_result": 4.8,
-      "cpc": 3.2,
-      "cpm": 76.2,
-      "impressions": 1133,
-      "landing_page_views": 24,
-      "link_clicks": 27,
+      "cost_per_lpv": 3.09,
+      "cost_per_result": 4.91,
+      "cpc": 2.78,
+      "cpm": 76.62,
+      "impressions": 1090,
+      "landing_page_views": 27,
+      "link_clicks": 30,
       "messages": 0,
-      "pixel_leads": 18,
+      "pixel_leads": 17,
       "platform": "Meta",
-      "reach": 559,
+      "reach": 572,
       "result_type": "Website leads",
-      "results": 18.0,
-      "spend": 86.34,
+      "results": 17.0,
+      "spend": 83.52,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     },
     {
       "campaign_name": "REBUILT 3.16.26-KS-CS PAGE- [COLD] -[New]- Video Views- ABO-$7/day",
-      "cost_per_lpv": 20.19,
+      "cost_per_lpv": 30.54,
       "cost_per_result": 0.01,
-      "cpc": 15.14,
-      "cpm": 6.34,
-      "impressions": 9550,
-      "landing_page_views": 3,
-      "link_clicks": 4,
+      "cpc": 12.22,
+      "cpm": 6.17,
+      "impressions": 9899,
+      "landing_page_views": 2,
+      "link_clicks": 5,
       "messages": 0,
       "pixel_leads": 0,
       "platform": "Meta",
-      "reach": 8763,
+      "reach": 8623,
       "result_type": "Video plays",
-      "results": 8246.0,
-      "spend": 60.56,
+      "results": 8539.0,
+      "spend": 61.08,
       "unique_outbound_clicks": 0,
       "uo_ctr": null
     }
@@ -147,83 +102,83 @@
   "currency": "USD",
   "daily": [],
   "display_name": "Tax Debt Consultant",
-  "generated_at": "2026-12-11T05:19:30.391038-08:00",
+  "generated_at": "2026-12-18T05:20:02.193535-08:00",
   "headline": [
     {
       "format": "money",
       "key": "spend",
       "label": "Ad spend",
-      "prior": 568.17,
+      "prior": 543.26,
       "trend": [
-        536.82,
         568.86,
         552.14,
         508.7,
         555.62,
         535.14,
         568.17,
-        543.14
+        543.26,
+        532.39
       ],
-      "value": 543.14
+      "value": 532.39
     },
     {
       "format": "int",
       "key": "pixel_leads",
       "label": "Pixel leads",
-      "prior": 281,
+      "prior": 290,
       "trend": [
-        250,
         251,
         246,
         230,
         286,
         268,
         281,
-        290
+        290,
+        230
       ],
-      "value": 290
+      "value": 230
     },
     {
       "format": "money",
       "key": "cpl",
       "label": "Cost per lead (Meta)",
-      "prior": 2.02,
+      "prior": 1.87,
       "trend": [
-        2.15,
         2.27,
         2.24,
         2.21,
         1.94,
         2.0,
         2.02,
-        1.87
+        1.87,
+        2.31
       ],
-      "value": 1.87
+      "value": 2.31
     },
     {
       "format": "int",
       "key": "landing_page_views",
       "label": "Landing page views",
-      "prior": 492,
+      "prior": 568,
       "trend": [
-        429,
         432,
         410,
         402,
         554,
         550,
         492,
-        568
+        568,
+        464
       ],
-      "value": 568
+      "value": 464
     }
   ],
   "insight": null,
   "insights": {
-    "creative": "The comic ad (image, 67 leads) opens with a card declined at the pump because of an IRS bank levy, then offers the free digital comic. The Vol 2 image ad (53 leads) leads with 'Haven't filed in years? Read this free book first.' The refund ad (39 leads) warns the IRS can take your whole refund if you owe back taxes, with the free book as the offer. Worth testing a short real-life story opener, like the comic's, on the free book ad, since the story hook pulls the most leads.",
-    "doing": "Meta counted 290 leads at $1.87 each on $543.14 of ad spend, up from 281 leads at $2.02 the week before. More leads for less money.",
-    "look_into": "The Tax Debt Book Vol 2 test at $25 a day finished its full days at $2.09 per real sign-up, just over the $2.00 limit. Meta counted those leads at $1.00, but the limit is judged on real sign-ups.",
-    "next": "We recommend deciding on the Vol 2 budget against the $2.00 limit this week, and giving the new test ads a full week before judging them."
+    "creative": "The top ad, headline 'Haven't Filed in Years? Read This Free Book First.', opens on refund season news, then warns the IRS can seize your whole refund if you owe. It brought 97 leads at $1.27. The comic image, a card declined at the pump after an IRS bank levy, brought 58 at $2.01. 'Your Refund Is Bait' brought 21 at $2.11. Worth testing the 'Haven't Filed in Years?' headline on the comic ad, since that headline brought the cheapest leads.",
+    "doing": "Meta counted 230 leads at $2.31 each on $532.39 of ad spend, down from 290 leads at $1.87 the week before. CRM leads are not available because no lead list is connected.",
+    "look_into": "The Never Give Up campaign cost $4.91 a lead (17 leads on $83.52), against $1.50 to $2.76 on the other three lead campaigns. Landing page views also fell to 464 from 568 the week before.",
+    "next": "We recommend moving part of the Never Give Up budget to the Tax Debt Book Vol 2 campaign, which brought 118 of the week's 230 leads at $1.50 each, and checking the result after a full week."
   },
   "labels": {},
   "metrics": {
@@ -231,26 +186,26 @@
     "appointments_showed": 0,
     "cost_per_booking": null,
     "cost_per_message": null,
-    "cpl": 1.87,
+    "cpl": 2.31,
     "crm_leads": 0,
     "crm_leads_raw": 0,
-    "ctr": 0.028942,
+    "ctr": 0.023668,
     "google_conversions": 0,
     "google_spend": 0,
-    "impressions": 20420,
-    "landing_page_views": 568,
-    "link_clicks": 591,
+    "impressions": 21633,
+    "landing_page_views": 464,
+    "link_clicks": 512,
     "messages": 0,
     "meta_cpl": null,
     "meta_crm_leads": null,
-    "meta_spend": 543.14,
+    "meta_spend": 532.39,
     "odoo_leads": 0,
     "odoo_order_value": 0,
     "odoo_orders": 0,
     "odoo_won": 0,
-    "pixel_leads": 290,
-    "reach": 15815,
-    "spend": 543.14,
+    "pixel_leads": 230,
+    "reach": 16415,
+    "spend": 532.39,
     "tiktok_leads": 0,
     "tiktok_spend": 0
   },
@@ -259,26 +214,26 @@
     "appointments_showed": 0,
     "cost_per_booking": null,
     "cost_per_message": null,
-    "cpl": 2.02,
+    "cpl": 1.87,
     "crm_leads": 0,
     "crm_leads_raw": 0,
-    "ctr": 0.029258,
+    "ctr": 0.028935,
     "google_conversions": 0,
     "google_spend": 0,
-    "impressions": 18115,
-    "landing_page_views": 492,
-    "link_clicks": 530,
+    "impressions": 20425,
+    "landing_page_views": 568,
+    "link_clicks": 591,
     "messages": 0,
     "meta_cpl": null,
     "meta_crm_leads": null,
-    "meta_spend": 568.17,
+    "meta_spend": 543.26,
     "odoo_leads": 0,
     "odoo_order_value": 0,
     "odoo_orders": 0,
     "odoo_won": 0,
-    "pixel_leads": 281,
-    "reach": 13451,
-    "spend": 568.17,
+    "pixel_leads": 290,
+    "reach": 15817,
+    "spend": 543.26,
     "tiktok_leads": 0,
     "tiktok_spend": 0
   },
@@ -287,64 +242,64 @@
   "segments": [],
   "top_ads": [
     {
+      "ad_name": "DCT- Iteration/Haven't filed-DOWNLOAD",
+      "campaign_name": "KS -DCT- [COLD]-Tax Debt Book Vol 2-Lead -CBO-Scaled  12.17.26",
+      "cost_per_result": 1.27,
+      "crm_leads": null,
+      "hook": "Opens on refund season news, then warns the IRS can seize your whole refund if you owe. Headline 'Haven't Filed in Years? Read This Free Book First.'",
+      "link_clicks": 181,
+      "messages": 0,
+      "pixel_leads": 97,
+      "preview_url": "https://fb.me/1XuGKz4IY0NgeNc",
+      "spend": 123.58
+    },
+    {
       "ad_name": "Control Ad 2- IMG- EP 1697188685750888- Tax Underworld Red BG- Download",
-      "campaign_name": "KS-COLD-DCT-Lead-Free Comic-Tax Underworld-CBO-Scaled 11.30.26",
-      "cost_per_result": 1.9,
+      "campaign_name": "KS-COLD-DCT-Lead-Free Comic-Tax Underworld-CBO-Scaled  12.17.26",
+      "cost_per_result": 2.01,
       "crm_leads": null,
       "hook": "Image. Opens with a card declined at the pump from an IRS bank levy, then offers the free digital comic The Tax Underworld.",
-      "link_clicks": 190,
+      "link_clicks": 140,
       "messages": 0,
-      "pixel_leads": 67,
-      "preview_url": "https://fb.me/1XwUjseUlvtgjBO",
-      "spend": 127.09
-    },
-    {
-      "ad_name": "Control- IMG- EP - 1541389707997454",
-      "campaign_name": "KS -DCT- [COLD]-Tax Debt Book Vol 2-Lead -CBO-Scaled 11.30.26",
-      "cost_per_result": 1.04,
-      "crm_leads": null,
-      "hook": "Image. Headline 'Haven't filed in years? Read this free book first.' Says ignoring the IRS makes it worse and offers the free tax debt book.",
-      "link_clicks": 70,
-      "messages": 0,
-      "pixel_leads": 53,
-      "preview_url": "https://fb.me/24w6ZjwTIovhYEm",
-      "spend": 54.88
-    },
-    {
-      "ad_name": "DCT- Tax Debt Book Version 2-LEARN/DOWNLOAD",
-      "campaign_name": "KS -DCT- [COLD]-Tax Debt Book Vol 2-Lead -CBO-Scaled 11.30.26",
-      "cost_per_result": 1.09,
-      "crm_leads": null,
-      "hook": "Opens with refund season news, then warns the IRS can seize your whole refund if you owe back taxes. Offers the free tax debt book.",
-      "link_clicks": 84,
-      "messages": 0,
-      "pixel_leads": 39,
-      "preview_url": "https://fb.me/1VhoDnBCvPuw82q",
-      "spend": 42.56
-    },
-    {
-      "ad_name": "DCT- Tax Debt Book Version 2-LEARN/DOWNLOAD",
-      "campaign_name": "KS -DCT- [COLD]-Tax Debt Book Vol 2-Lead -CBO-Scaled 11.30.26",
-      "cost_per_result": 1.25,
-      "crm_leads": null,
-      "hook": "Opens with refund season news, then warns the IRS can seize your whole refund if you owe back taxes. Offers the free tax debt book.",
-      "link_clicks": 50,
-      "messages": 0,
-      "pixel_leads": 36,
-      "preview_url": "https://fb.me/28PDX4QNNNLeXGI",
-      "spend": 45.06
+      "pixel_leads": 58,
+      "preview_url": "https://fb.me/zpqw17rADtbYRyE",
+      "spend": 116.58
     },
     {
       "ad_name": "Control- IMG-EP 1488738616595897 -  Learn",
-      "campaign_name": "[REBUILT 3.16] KS - [COLD] - CS Page-ESCAPE THE IRS-LEAD - CBO-Scaled 11.30.26",
-      "cost_per_result": 1.33,
+      "campaign_name": "[REBUILT 3.16] KS - [COLD] - CS Page-ESCAPE THE IRS-LEAD - CBO-Scaled 12.17.26",
+      "cost_per_result": 2.11,
       "crm_leads": null,
-      "hook": "Image. Opens 'If you owe back taxes and have been keeping your head down, hear this before you file.' Warns filing updates IRS records.",
-      "link_clicks": 70,
+      "hook": "Image. Opens 'If you owe back taxes, hear this before you file.' Headline 'Your Refund Is Bait. The IRS Keeps It If You Owe.' Free book.",
+      "link_clicks": 65,
       "messages": 0,
-      "pixel_leads": 34,
-      "preview_url": "https://fb.me/1YoyEPJQRPHU5TU",
-      "spend": 45.24
+      "pixel_leads": 21,
+      "preview_url": "https://fb.me/29nEgN6nq72rXok",
+      "spend": 44.22
+    },
+    {
+      "ad_name": "DCT- Tax Debt Book Version 2-LEARN/DOWNLOAD",
+      "campaign_name": "KS -DCT- [COLD]-Tax Debt Book Vol 2-Lead -CBO-Scaled  12.17.26",
+      "cost_per_result": 2.25,
+      "crm_leads": null,
+      "hook": "Opens with refund season news, then warns the IRS can seize your whole refund if you owe back taxes. Offers the free tax debt book.",
+      "link_clicks": 27,
+      "messages": 0,
+      "pixel_leads": 11,
+      "preview_url": "https://fb.me/1UlEyRIEUv23Xhs",
+      "spend": 24.71
+    },
+    {
+      "ad_name": "Control- IMG- EP - 1541389707997454",
+      "campaign_name": "KS -DCT- [COLD]-Tax Debt Book Vol 2-Lead -CBO-Scaled  12.17.26",
+      "cost_per_result": 3.26,
+      "crm_leads": null,
+      "hook": "Image. Headline 'Haven't filed in years? Read this free book first.' Says ignoring the IRS makes it worse and offers the free tax debt book.",
+      "link_clicks": 18,
+      "messages": 0,
+      "pixel_leads": 6,
+      "preview_url": "https://fb.me/2nRZAUQySUsincF",
+      "spend": 19.54
     }
   ],
   "unavailable": [
@@ -370,7 +325,7 @@
         "ok": true
       },
       {
-        "detail": "meta 543.14, google 0.00, tiktok 0.00, total 543.14",
+        "detail": "meta 532.39, google 0.00, tiktok 0.00, total 532.39",
         "name": "spend",
         "ok": true
       },
@@ -385,13 +340,8 @@
         "ok": true
       },
       {
-        "detail": "expected 1.87, got 1.87",
+        "detail": "expected 2.31, got 2.31",
         "name": "cpl",
-        "ok": true
-      },
-      {
-        "detail": "3 columns recounted from raw rows",
-        "name": "campaign_test",
         "ok": true
       },
       {
@@ -420,7 +370,7 @@
         "ok": true
       },
       {
-        "detail": "raw rows by date: 2026-12-04=5; report has no daily audit rows",
+        "detail": "raw rows by date: 2026-12-11=5; report has no daily audit rows",
         "name": "raw_rows_covered",
         "ok": true
       },
@@ -435,7 +385,7 @@
         "ok": true
       },
       {
-        "detail": "meta pixel leads 290.00, CRM leads 0",
+        "detail": "meta pixel leads 230.00, CRM leads 0",
         "name": "tracking_drift",
         "ok": true
       }
@@ -443,8 +393,8 @@
     "status": "pass"
   },
   "window": {
-    "end": "2026-12-10",
-    "label": "Dec 4 to Dec 10",
-    "start": "2026-12-04"
+    "end": "2026-12-17",
+    "label": "Dec 11 to Dec 17",
+    "start": "2026-12-11"
   }
 }
